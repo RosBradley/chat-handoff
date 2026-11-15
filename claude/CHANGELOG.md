@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- The Claude Code plugin is now called `chat-handoff`, the same as the skill and the marketplace, ready for Anthropic's plugin directory: `/plugin install chat-handoff@chat-handoff`, run directly as `/chat-handoff:chat-handoff`. If you installed it as `chat-handoff-for-claude`, uninstall that first with `/plugin uninstall chat-handoff-for-claude@chat-handoff`. The claude.ai download keeps its name, `chat-handoff-for-claude.zip`.
+- The plugin has an icon, and its manifest lists the documentation, support and privacy pages. The README has a Privacy section.
+
 ## 2.0.0 (in testing)
 
 - Version numbers jump from 0.4.0 to 2.0.0: the Claude, ChatGPT and Microsoft Copilot skills now share one version number and one release, with a download for each.

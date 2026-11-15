@@ -1,15 +1,21 @@
 {
-  "name": "chat-handoff-for-claude",
+  "name": "chat-handoff",
   "description": "Chat Handoff for Claude: carry a chat's work into a new chat or to another AI, or review a side chat's work item by item and fold what you approve into a master chat.",
   "version": "2.0.0",
   "author": {
     "name": "RosBradley"
   },
+  "homepage": "https://github.com/RosBradley/chat-handoff/tree/main/claude",
+  "repository": "https://github.com/RosBradley/chat-handoff",
   "license": "MIT",
   "keywords": [
     "handoff",
     "context",
     "chats",
     "skill"
-  ]
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/RosBradley/chat-handoff/blob/main/claude/README.md",
+  "supportUrl": "https://github.com/RosBradley/chat-handoff/issues",
+  "privacyPolicyUrl": "https://github.com/RosBradley/chat-handoff/blob/main/claude/README.md#privacy"
 }

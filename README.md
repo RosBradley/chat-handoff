@@ -17,7 +17,7 @@ Each folder has its own README with the commands, setup steps and limits for tha
 **Claude Code plugin:**
 
 ```
-/plugin install chat-handoff-for-claude --marketplace RosBradley/chat-handoff
+/plugin install chat-handoff --marketplace RosBradley/chat-handoff
 ```
 
 ## License

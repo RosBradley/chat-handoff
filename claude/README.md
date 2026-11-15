@@ -184,19 +184,19 @@ zip -r chat-handoff-for-claude.zip chat-handoff-for-claude/
 Install it as a plugin, in one step:
 
 ```
-/plugin install chat-handoff-for-claude --marketplace RosBradley/chat-handoff
+/plugin install chat-handoff --marketplace RosBradley/chat-handoff
 ```
 
 On Claude Code older than 2.1.275, use two steps instead:
 
 ```
 /plugin marketplace add RosBradley/chat-handoff
-/plugin install chat-handoff-for-claude@chat-handoff
+/plugin install chat-handoff@chat-handoff
 ```
 
-Then type `handoff` (or `.push`), or run it directly with `/chat-handoff-for-claude:chat-handoff`.
+Then type `handoff` (or `.push`), or run it directly with `/chat-handoff:chat-handoff`.
 
-If you installed it before 2.0.0, the marketplace was called `chat-handoff-for-claude`: run `/plugin marketplace remove chat-handoff-for-claude` first, then install as above.
+If you installed it before 2.0.0, the marketplace was called `chat-handoff-for-claude`: run `/plugin marketplace remove chat-handoff-for-claude` first, then install as above. If you installed the plugin under the name `chat-handoff-for-claude` (2.0.0), run `/plugin uninstall chat-handoff-for-claude@chat-handoff` first.
 
 To install without the plugin system, copy `claude/skills/chat-handoff/` from this repository to `~/.claude/skills/chat-handoff/` (all your projects) or `.claude/skills/chat-handoff/` (one repository).
 
@@ -226,6 +226,10 @@ On Linux, the eval's shell sandbox blocks writes to `/tmp`, where it also puts e
 - Claude can't see how full a chat is or how much usage you have left, so `handoff?` (`.push?`) is a judgment call, not a meter.
 - Chats in different claude.ai Projects can't see each other's files. Hand off within a project.
 - Without a Project or folder, `pickup` (`.pull`) depends on past-chat search finding the handoff. Past-chat search is only on paid plans (Pro, Max, Team and Enterprise), is on by default (**Settings > Memory > Search and reference chats**), and skips incognito chats. On the Free plan, or if it can't find the handoff, the skill asks you to paste it.
+
+## Privacy
+
+Chat Handoff collects nothing and sends nothing anywhere. It's a set of instructions for Claude, with no server, account or tracking of its own. Handoff files are saved only where the chat already works (the Project's files, your working folder, or the chat itself), and a transfer package is a ZIP you download and carry yourself. What Claude does with your chats is covered by your Claude account's own terms and privacy policy.
 
 ## License
 
