@@ -12,7 +12,7 @@ Cowork keeps no memory between conversations, and a long chat gets slower and ha
 
 You need Microsoft Copilot with Copilot Cowork, which takes a Microsoft 365 Copilot license and access from your IT admin.
 
-1. Download [chat-handoff-for-microsoft-copilot.zip](https://github.com/RosBradley/chat-handoff/releases/download/v2.0.0/chat-handoff-for-microsoft-copilot.zip) (version 2.0.0). Keep it zipped: `SKILL.md` is at the top, with its appendices in `references/` and `assets/`.
+1. Download [chat-handoff-for-microsoft-copilot.zip](https://github.com/RosBradley/chat-handoff/releases/latest/download/chat-handoff-for-microsoft-copilot.zip). Keep it zipped: `SKILL.md` is at the top, with its appendices in `references/` and `assets/`.
 2. In Cowork, open **Customize**, the **Skills** tab, the arrow next to **Add**, then **Upload skill**, and choose the zip. Don't upload `SKILL.md` on its own, or the appendices are left behind.
 3. Start a new conversation: Cowork finds skills when a conversation starts.
 

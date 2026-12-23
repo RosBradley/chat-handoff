@@ -166,7 +166,7 @@ How to start, rename and find chats in each app, and the cases where a handoff f
 
 ### claude.ai (web, desktop and mobile)
 
-1. Download [chat-handoff-for-claude.zip](https://github.com/RosBradley/chat-handoff/releases/download/v2.0.0/chat-handoff-for-claude.zip) (version 2.0.0).
+1. Download [chat-handoff-for-claude.zip](https://github.com/RosBradley/chat-handoff/releases/latest/download/chat-handoff-for-claude.zip).
 2. Upload it and turn it on under **Customize > Skills**. If you have an earlier version, uploading this one replaces it, since the ID is the same.
 
 The zip unzips into a folder named `chat-handoff-for-claude`; the skill inside is still called `chat-handoff`.

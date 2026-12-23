@@ -86,13 +86,12 @@ jobs:
           python -m unittest discover -s tests -v
           python scripts/build.py
 
-      # The download links name the version, so a version bump must update them all.
-      - name: Check the download links name this version
-        env:
-          VERSION: ${{ steps.version.outputs.version }}
+      # The download links point at the latest release (releases/latest), so a version bump
+      # doesn't have to touch them. A link that names a version would go stale at the next one.
+      - name: Check no download link names a version
         run: |
-          stale="$(grep -rnoE 'releases/(download|tag)/[a-z-]*v[0-9]+\.[0-9]+\.[0-9]+' README.md claude chatgpt microsoft-copilot --include='*.md' --exclude=CHANGELOG.md | grep -vE "releases/(download|tag)/v$VERSION\$" || true)"
-          [ -z "$stale" ] || { echo "::error::These links don't name v$VERSION:"; echo "$stale"; exit 1; }
+          pinned="$(grep -rnoE 'releases/(download|tag)/[a-z-]*v[0-9]+\.[0-9]+\.[0-9]+' README.md claude chatgpt microsoft-copilot --include='*.md' --exclude=CHANGELOG.md || true)"
+          [ -z "$pinned" ] || { echo "::error::These links name a version; use releases/latest instead:"; echo "$pinned"; exit 1; }
 
       - name: Skip a version that's already released
         id: check
